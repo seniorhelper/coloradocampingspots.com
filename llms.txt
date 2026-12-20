@@ -15,7 +15,7 @@
 ## Guides added October 2026
 
 - [About Colorado Camping Spots](https://coloradocampingspots.com/about/): About Colorado Camping Spots: who publishes this independent Colorado camping guide, what it covers, how it is funded and how to send corrections.
-- [Backpacking Permits in Colorado](https://coloradocampingspots.com/backpacking-permits-colorado/): Where Colorado backcountry trips need overnight permits: Rocky Mountain National Park, Indian Peaks, Maroon Bells-Snowmass, Great Sand Dunes and Black Canyon.
+- [Colorado Backcountry Permits](https://coloradocampingspots.com/backpacking-permits-colorado/): Which Colorado backcountry trips need an overnight permit, what each costs and when booking opens: Rocky Mountain NP, Indian Peaks, Maroon Bells-Snowmass, Great Sand Dunes, Black Canyon, plus 2026 rule changes at Blue Lakes and Navajo Lake Basin.
 - [Bear Safety for Colorado Campers](https://coloradocampingspots.com/bear-safety-camping-colorado/): Bear safety for Colorado campers: black bear behavior, food storage in camp and the backcountry, canister rules and what to do if a bear visits.
 - [BLM Camping in Colorado](https://coloradocampingspots.com/blm-camping-colorado/): Camping on BLM land in Colorado: the 14-day, 30-air-mile occupancy rule, developed BLM campgrounds, desert conditions and fire orders.
 - [Camping Near Denver](https://coloradocampingspots.com/camping-near-denver/): Where to camp near Denver: Chatfield, Cherry Creek, Golden Gate Canyon and Staunton state parks, Pike National Forest designated sites and Brainard Lake.
@@ -25,10 +25,14 @@
 - [Colorado Fire Restrictions, Explained](https://coloradocampingspots.com/colorado-fire-restrictions/): Colorado campfire rules explained: what Stage 1 and Stage 2 fire restrictions ban, who sets them, where to check current orders and safe fires.
 - [Camping in Colorado State Parks](https://coloradocampingspots.com/colorado-state-parks-camping/): Camping in Colorado state parks: CPW reservations, the Keep Colorado Wild Pass, stay limits, pet rules, cabins, yurts and check-in times.
 - [Contact us](https://coloradocampingspots.com/contact/): Contact the editors of Colorado Camping Spots with corrections, campground updates, questions or suggestions about camping in Colorado.
-- [Dispersed Camping in Colorado](https://coloradocampingspots.com/dispersed-camping-colorado/): Free dispersed camping on Colorado national forests: stay limits, distances from water, Motor Vehicle Use Maps and designated-site areas.
+- [Dispersed Camping in Colorado](https://coloradocampingspots.com/dispersed-camping-colorado/): Free dispersed camping in Colorado: stay limits by forest, water and road setbacks, where it is allowed by region, Lost Park Road (County Road 56), 2026 rule changes, MVUM tips and winter notes.
 - [How we research](https://coloradocampingspots.com/editorial-policy/): Editorial standards for Colorado Camping Spots: official agency sources, how we handle fees and site counts, safety guidance and updates.
 - [Leave No Trace, Colorado Style](https://coloradocampingspots.com/leave-no-trace-colorado/): Leave No Trace for Colorado campers: the seven principles applied to alpine tundra, desert soil, crowded trailheads, human waste, campfires and wildlife.
 - [Colorado's Other National Park Campgrounds](https://coloradocampingspots.com/national-park-camping-colorado/): Camping at Mesa Verde, Great Sand Dunes, Black Canyon, Colorado National Monument and Dinosaur: campgrounds, booking rules and permits.
 - [Privacy policy](https://coloradocampingspots.com/privacy/): How Colorado Camping Spots handles data: Google AdSense and vendor ad cookies, how to opt out, consent for EEA and UK visitors, and contact messages.
 - [Camping in Rocky Mountain National Park](https://coloradocampingspots.com/rocky-mountain-national-park-camping/): Camping in Rocky Mountain National Park: Aspenglen, Glacier Basin, Moraine Park, Timber Creek and Longs Peak, timed entry and wilderness permits.
 - [Terms & safety disclaimer](https://coloradocampingspots.com/terms/): Terms of use and safety disclaimer for Colorado Camping Spots: information accuracy, outdoor risk, agency rules, outbound links and our content.
+
+## Guides added December 2026
+
+- [Southeast Colorado Camping](https://coloradocampingspots.com/southeast-colorado-camping/): Camping in southeast Colorado: Lake Pueblo, Lathrop, Trinidad Lake and John Martin Reservoir state parks, Blue Lake near Cuchara and the Comanche National Grassland, with fees, winter openings and closures.
