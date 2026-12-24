@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/images/colorado-camping-spots-favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/extra.css">
 <script type="application/ld+json">
@@ -91,7 +91,12 @@
 <!-- savelist v1.0.0 -->
 <link rel="stylesheet" href="/assets/savelist/savelist.min.css?v=1.0.0">
 <script defer src="/assets/savelist/savelist.min.js?v=1.0.0" data-site-name="Colorado Camping Spots" data-mode="trip" data-accent="#2e6b3a"></script>
-</head>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<script src="/install.js" defer></script>
+<script src="/lead-send.js" defer></script>
+<style>/* readability */main p a:not([class]),main li a:not([class]){text-decoration:underline;text-underline-offset:2px}.cg-desc a{text-decoration:underline}</style></head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site-header">
@@ -113,7 +118,7 @@
 <h2>Send us a message</h2>
 <p>Use this form for corrections, campground updates, questions about a guide or topic suggestions. Replies go out by email, normally within a week. We are not a reservation service and cannot book, change or cancel campsites or permits.</p>
 <div class="formcard">
-<form id="contactForm" action="https://formsubmit.co/info@eyetoad.com" method="POST" novalidate>
+<form id="contactForm" action="https://clients.eyetoad.com/lead/send.php" method="POST" novalidate>
 <input type="hidden" name="_subject" value="Contact form: coloradocampingspots.com">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_captcha" value="false">
@@ -124,7 +129,7 @@
 <div class="field"><label for="c_page">Campground or page <span class="hint">(optional)</span></label><input type="text" id="c_page" name="page_about" placeholder="For example, the dispersed camping guide"></div>
 <div class="field"><label for="c_msg">Message</label><textarea id="c_msg" name="message" required></textarea></div>
 <button class="sendbtn" type="submit">Send message</button>
-<p class="formnote">Submissions travel through FormSubmit to the publisher. We only use your address to answer you; details are in the <a href="/privacy/">privacy policy</a>.</p>
+<p class="formnote">Form messages go straight to our own lead server, not to a third-party form service. We only use your address to answer you; details are in the <a href="/privacy/">privacy policy</a>.</p>
 <div class="formmsg" id="contactMsg" role="status" aria-live="polite"></div>
 </form>
 </div>
@@ -155,6 +160,7 @@
     <div>&copy; 2026 Colorado Camping Spots. Independent guide; not affiliated with Colorado Parks and Wildlife, Recreation.gov or any federal agency.</div>
     <div class="footer-credit">Site by <a href="https://eyetoad.com/" rel="nofollow">Eye To Ad Media</a></div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 <script src="/assets/site.js" defer></script>
 <script>
@@ -170,7 +176,7 @@
     for(var i=0;i<req.length;i++){var v=(req[i].value||'').trim(); if(!v||(req[i].type==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))){show(false,'Please fill in your name, a valid email address and a message.');req[i].focus();return;}}
     btn.disabled=true; var label=btn.textContent; btn.textContent='Sending…';
     var data=new FormData(form); data.append('page',location.href);
-    fetch('https://formsubmit.co/ajax/info@eyetoad.com',{method:'POST',headers:{'Accept':'application/json'},body:data})
+    fetch('https://clients.eyetoad.com/lead/send.php',{method:'POST',headers:{'Accept':'application/json'},body:data})
       .then(function(r){if(!r.ok) throw 0; return r.json();})
       .then(function(j){if(j&&(j.success===false||j.success==='false')) throw 0; show(true,'Thanks. Your message was sent and we will reply by email.'); form.reset();})
       .catch(function(){show(false,'Sorry, that did not go through. Please email info@eyetoad.com directly.');})
